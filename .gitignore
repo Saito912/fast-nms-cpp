@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.whl
+
+# Native extension outputs
+*.pyd
+*.so
+*.dylib
+
+# Virtual environments
+.venv/
+.venv_validate/
+venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local downloaded archives
+eigen-3.4.0.zip
